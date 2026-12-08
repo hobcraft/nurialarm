@@ -7,8 +7,6 @@ lang: en
 
 # Paint Alarm Privacy Policy
 
-Last updated: December 8, 2026
-
 Paint Alarm ("the app") does not collect personal information.
 
 ## Information we don't collect
@@ -44,10 +42,12 @@ Since the app sends no information outside your iPhone, nothing is shared with t
 
 ## Changes to this policy
 
-If this policy changes, we will update this page and the date above.
+If this policy changes, we will update this page and the date below.
 
 ## Contact
 
 Provider: hobcraft
 
 See the [support page]({{ site.baseurl }}/en/support/).
+
+Last updated: December 8, 2026
