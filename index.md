@@ -4,11 +4,22 @@ title: ぬりアラーム
 permalink: /
 ---
 
+[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
+
 # ぬりアラーム
 
 シフトをカレンダーに塗るだけで、毎日の起きる時刻が決まる iPhone の目覚ましです。祝日と振替休日は鳴らしません。
 
 アカウント登録も広告もありません。設定はすべて iPhone の中に保存します。
+
+<!-- 画像は assets/ のストア用スクショ（~/Desktop/Appstore_提出用/ぬりアラーム/04_スクショ5枚 のコピー） -->
+<div class="shots" style="display:flex;gap:12px;overflow-x:auto;padding:8px 0 16px;scroll-snap-type:x mandatory">
+  <img src="{{ site.baseurl }}/assets/01_calendar.png" alt="シフトを塗ると、起きる時刻が並ぶ" width="230" style="flex:none;border-radius:18px;scroll-snap-align:start" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/02_paint.png" alt="シフトを塗る画面" width="230" style="flex:none;border-radius:18px;scroll-snap-align:start" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/05_holiday.png" alt="祝日は鳴らさない" width="230" style="flex:none;border-radius:18px;scroll-snap-align:start" loading="lazy">
+</div>
+
+ほかの画面は [App Store](https://apps.apple.com/jp/app/id6843836682) で見られます。
 
 ## できること
 
@@ -29,3 +40,5 @@ iOS 26.0 以上の iPhone。
 
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
+
+<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
