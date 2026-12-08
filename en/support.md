@@ -5,15 +5,13 @@ permalink: /en/support/
 lang: en
 ---
 
-[日本語](../../support/)
-
 # Paint Alarm Support
 
 For questions, bug reports, or requests, please email us.
 
 ## Contact
 
-**Email: yumsaki@gol.com**
+**Email: hobcraft.apps@icloud.com**
 
 We usually reply within a few days. For bug reports, the following helps us look into it faster:
 

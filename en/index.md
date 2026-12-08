@@ -5,8 +5,6 @@ permalink: /en/
 lang: en
 ---
 
-[← Apps by hobcraft](https://hobcraft.github.io/) · [日本語](../)
-
 # Paint Alarm
 
 An iPhone alarm clock for shift workers. Paint your shifts onto the calendar, and each day's wake-up time is set. Public holidays are skipped automatically.
@@ -36,4 +34,3 @@ iPhone with iOS 26.0 or later.
 - [Support & FAQ]({{ site.baseurl }}/en/support/)
 - [Privacy Policy]({{ site.baseurl }}/en/privacy/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

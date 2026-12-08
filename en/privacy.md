@@ -5,8 +5,6 @@ permalink: /en/privacy/
 lang: en
 ---
 
-[日本語](../../privacy/)
-
 # Paint Alarm Privacy Policy
 
 Last updated: December 8, 2026

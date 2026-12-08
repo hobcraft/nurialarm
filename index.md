@@ -4,8 +4,6 @@ title: ぬりアラーム
 permalink: /
 ---
 
-[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
-
 # ぬりアラーム
 
 シフトをカレンダーに塗るだけで、毎日の起きる時刻が決まる iPhone の目覚ましです。祝日と振替休日は鳴らしません。
@@ -33,4 +31,3 @@ iOS 26.0 以上の iPhone。
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
